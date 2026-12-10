@@ -63,6 +63,8 @@ Built a rental price prediction model by scraping property listings and engineer
 + **Model Training**: Trained five machine learning models with baseline configurations, selected an XGBoost regression model with optimized hyperparameters, and achieved a test dataset performance with an RMSE of 995, a MAPE of 0.13, and an R² of 0.90.
 + **Model Deployment**: Created a web application for serving the XGBoost model using the Flask framework. Containerized this application using Docker and successfully deployed the Docker container on render.com.
 
+<br>
+
 🛠️ **Built With**  
 [![Python][Python-badge]][Python-url]
 [![NumPy][NumPy-badge]][NumPy-url]
