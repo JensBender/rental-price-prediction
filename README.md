@@ -68,7 +68,8 @@ Built a rental price prediction model by scraping property listings and engineer
 [![NumPy][NumPy-badge]][NumPy-url]
 [![Pandas][Pandas-badge]][Pandas-url]
 [![Matplotlib][Matplotlib-badge]][Matplotlib-url]
-[![scikit-learn][scikit-learn-badge]][scikit-learn-url]<br>
+[![scikit-learn][scikit-learn-badge]][scikit-learn-url]
+[![XGBoost][XGBoost-badge]][XGBoost-url]<br>
 [![Flask][Flask-badge]][Flask-url]
 [![Docker][Docker-badge]][Docker-url]
 [![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
@@ -242,6 +243,8 @@ This is a list of the Python packages you need.
 [Matplotlib-url]: https://matplotlib.org/
 [scikit-learn-badge]: https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white
 [scikit-learn-url]: https://scikit-learn.org/stable/
+[XGBoost-badge]: https://img.shields.io/badge/XGBoost-0068C7?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAqCAYAAADFw8lbAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEM0lEQVRYw+1YaUhUURTWmiZbbbGFfgSFLZARFITRYtFCIdFCFlESQQX9aYHoRwsGCQWBVBCtf5LCaLESTWkxzSwlC8KK9iKhjTZatNXXd+C7cHq8mXkz82b6Mxc+Zt659573vXPPPefcm5SUaIkW+2ZZVndgLrAXqAGeAz+BT8AH4DZQCKwGOv0PguOBMuvf9h14AFQC14FbwEfVvyaeBAcDperlLfwViyYHmJPBMYXxIrkC+MaXngNGAX2Au5TlBZkrlr0da4JtgN0k8waYaesPSRbym8DrWBO9RhLysr4BxgQlC1kt8DmWJDfy5U1AlxBjA5JlRGiOFckcoBV4CvR2OceRLP4/Ap54Qaqn+B6wGTgI1AF/gPey0znGDywFjgMXgSPAPPHhYGTp4z+A6kjJteWLzgO/Lee2mGMHAHeUvFX9vwKkBSG7j797IiE5FbhHBWK5BiAfmC1LRCLLObYTA7nIDgDpgI/x8TR11DhYth9wX33QnHAItpcvUwRl+Qaxrx1wiX1b1Jx1lO0MoNOQnefQ108lhe5uSXZlerNowQzVlwwcZt8xnWVoLfmo1AB6hwfKPJCNZl+pW5J+Za2j8mzrz1P+1t7WJ67QFES3jx9S6dBXQb1j3RI9yAnH7TkZzwvof4+BXg5z64FfQIcAugeZlbDJZ1Fe4pZktsosHW1941j1vDNhyGH+Fs7fFMIIS2y++Rb4avaAG6IXVRlWzRdnAcNIsCXY0qCvB/CSdeYmY1nxWdlgXI1G2YyUd2GJJ21ZODt9KEPPVb7MssXDhS50jCRZi27QRL+0GIIGqsTxgvJd0WSgzsB0FVKk7Qijms9jUSwbrApYa9yJvvqQOq/b42qkhA1Rk22KotQ3gz7ZqmNwtCR70F/raaX3JHsoQn2LOF/S8CIvq6JcKpYD10Ra4QtlBWHoSaYrmLxf4XX5tp6Kc7gRpLIZw/Al7bzLBFLI8c9N8eE10UlU/Iy/+XxxudpgBSFcp4rjqvnB0jZ4TVSW7CyVy5KnAWf4fEFZ9pDD3HRWUhYtKkXONj7P8JJgqqqiTAlm4mMJLZupfLZIzc/k4U58crtJxfwwic/dvCCZwguDZnNjQVJ1JPSKwXorfdZS0aCABXYz+3KV3iEkXuEFST/P4dJOOJR+DcoNLBYn0+gS91UGE+ITbPOL2D/bC6JTqKyYxbGf+T5TWfuR2mDzgVWMs7pl2PSOYBpt9CoL+XhX5CPJEocqXo4bp2zEfjCDmSyWZVuJe7T0ZK93u1/t7nOmQJb8r8aMlcssKVTEZymbrj+Mm/Jk1IWHW5J0gxO8T0oNUcj8ZMxM4TlL2mX7aSBWJM1SlwW6ibNdyUh9cINz5FjTNR4ki01+Fiu50JOvfHe//czlBdFjOphTtpKycjckVfEtWSs7VvdHtYx1fiXrz8opJSnREi3+7S9WHEb0a9y71gAAAABJRU5ErkJggg==
+[XGBoost-url]: https://xgboost.readthedocs.io/
 [Flask-badge]: https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white
 [Flask-url]: https://flask.palletsprojects.com/en/3.0.x/
 [Docker-badge]: https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white
