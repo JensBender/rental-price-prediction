@@ -14,9 +14,6 @@ Built a rental price prediction model by scraping property listings and engineer
 <ol>
   <li>
     <a href="#summary">Summary</a>
-    <ul>
-      <li><a href="#built-with">Built With</a></li>
-    </ul>
   </li>
   <li>
     <a href="#motivation">Motivation</a>
@@ -66,16 +63,16 @@ Built a rental price prediction model by scraping property listings and engineer
 + **Model Training**: Trained five machine learning models with baseline configurations, selected an XGBoost regression model with optimized hyperparameters, and achieved a test dataset performance with an RMSE of 995, a MAPE of 0.13, and an R² of 0.90.
 + **Model Deployment**: Created a web application for serving the XGBoost model using the Flask framework. Containerized this application using Docker and successfully deployed the Docker container on render.com.
 
-### Built With
-* [![Python][Python-badge]][Python-url]
-* [![NumPy][NumPy-badge]][NumPy-url]
-* [![Pandas][Pandas-badge]][Pandas-url]
-* [![Matplotlib][Matplotlib-badge]][Matplotlib-url]
-* [![scikit-learn][scikit-learn-badge]][scikit-learn-url]
-* [![Flask][Flask-badge]][Flask-url]
-* [![Docker][Docker-badge]][Docker-url] 
-* [![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
-* [![PyCharm][PyCharm-badge]][PyCharm-url] 
+🛠️ **Built With**  
+[![Python][Python-badge]][Python-url]
+[![NumPy][NumPy-badge]][NumPy-url]
+[![Pandas][Pandas-badge]][Pandas-url]
+[![Matplotlib][Matplotlib-badge]][Matplotlib-url]
+[![scikit-learn][scikit-learn-badge]][scikit-learn-url]<br>
+[![Flask][Flask-badge]][Flask-url]
+[![Docker][Docker-badge]][Docker-url]
+[![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
+[![PyCharm][PyCharm-badge]][PyCharm-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
