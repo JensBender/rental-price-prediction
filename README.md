@@ -67,13 +67,11 @@ Built a rental price prediction model by scraping property listings and engineer
 [![Python][Python-badge]][Python-url]
 [![NumPy][NumPy-badge]][NumPy-url]
 [![Pandas][Pandas-badge]][Pandas-url]
-[![Matplotlib][Matplotlib-badge]][Matplotlib-url]
+[![Matplotlib][Matplotlib-badge]][Matplotlib-url]<br>
 [![scikit-learn][scikit-learn-badge]][scikit-learn-url]
-[![XGBoost][XGBoost-badge]][XGBoost-url]<br>
+[![XGBoost][XGBoost-badge]][XGBoost-url]
 [![Flask][Flask-badge]][Flask-url]
 [![Docker][Docker-badge]][Docker-url]
-[![Jupyter Notebook][JupyterNotebook-badge]][JupyterNotebook-url]
-[![PyCharm][PyCharm-badge]][PyCharm-url]
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -249,7 +247,3 @@ This is a list of the Python packages you need.
 [Flask-url]: https://flask.palletsprojects.com/en/3.0.x/
 [Docker-badge]: https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white
 [Docker-url]: https://www.docker.com/
-[JupyterNotebook-badge]: https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white
-[JupyterNotebook-url]: https://jupyter.org/
-[PyCharm-badge]: https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green
-[PyCharm-url]: https://www.jetbrains.com/pycharm/
