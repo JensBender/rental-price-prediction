@@ -56,12 +56,12 @@ Built a rental price prediction model by scraping property listings and engineer
 
 <!-- SUMMARY -->
 ## Summary
-+ **Motivation**: Simplify the process of finding rental properties in Singapore's expensive real estate market by using machine learning to estimate rental prices. 
++ **Motivation**: Estimate monthly rents for Singapore rental listings with machine learning, so renters can compare an asking price with an estimate.
 + **Data Collection**: Scraped 1680 property listings from an online property portal, including information on price, size, address, bedrooms, bathrooms and more.
-+ **Exploratory Data Analysis**: Visualized property locations on an interactive map, generated a word cloud to extract insights from property agent descriptions, and examined descriptive statistics, distributions, and correlations.  
++ **Exploratory Data Analysis**: Visualized property locations on an interactive map, generated a word cloud of property agent descriptions to find features worth extracting, and examined descriptive statistics, distributions, and correlations.  
 + **Data Preprocessing**: Handled missing address data and engineered location-related features using the Google Maps API, extracted property features from agent descriptions and systematically evaluated multiple outlier handling methods. 
 + **Model Training**: Trained five machine learning models with baseline configurations, selected an XGBoost regression model with optimized hyperparameters, and achieved a test dataset performance with an RMSE of 995, a MAPE of 0.13, and an R² of 0.90.
-+ **Model Deployment**: Created a web application for serving the XGBoost model using the Flask framework. Containerized this application using Docker and successfully deployed the Docker container on render.com.
++ **Model Deployment**: Created a web application for serving the XGBoost model using the Flask framework. Containerized this application using Docker and deployed the Docker container on render.com.
 
 <br>
 
@@ -80,8 +80,8 @@ Built a rental price prediction model by scraping property listings and engineer
 
 <!-- MOTIVATION -->
 ## Motivation
-+ **Problem**: The rental property market in Singapore stands as one of the most expensive in the world. Navigating through this challenging landscape to find a lucrative deal can be a daunting task. Determining whether a property listing represents a fair deal or is excessively priced poses a considerable challenge to prospective renters.
-+ **Project Goal**: Simplify rental property search in Singapore, using machine learning to estimate rental prices and empower users to make informed decisions about listed properties being genuine opportunities or overpriced investments.
++ **Problem**: Rents in Singapore are among the highest in the world. Without a reference price, renters find it hard to tell whether a listing is fairly priced or overpriced.
++ **Project Goal**: Estimate the monthly rent of a Singapore property from its listing details, so that renters can compare the asking price with the estimate.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -99,7 +99,7 @@ Built a rental price prediction model by scraping property listings and engineer
 Visualized property locations on an interactive map of Singapore ([link here](https://jensbender.github.io/rental-price-prediction/map.html)) using Python's Folium library.   
 <img src="images/map.png" alt="Property map" width="80%">  
 
-Utilized a word cloud to visualize word frequencies in property agent descriptions, thus informing feature extraction.
+Used a word cloud of property agent descriptions to choose which features to extract.
 <img src="images/wordcloud.png" alt="Word cloud" width="80%">
 
 Explored descriptive statistics, distributions and correlations. 
@@ -110,8 +110,8 @@ Explored descriptive statistics, distributions and correlations.
 
 <!-- DATA PREPROCESSING -->
 ## Data Preprocessing
-+ **Data Enrichment**: Leveraged the Google Maps API to fill in missing addresses based on property names.
-+ **Feature Engineering**: Utilized the Google Maps API to obtain (a) latitude and longitude based on the address, (b) distance to the central business district, (c) distance to the closest school, and (d) average rating of nearby restaurants.
++ **Data Enrichment**: Used the Google Maps API to fill in missing addresses based on property names.
++ **Feature Engineering**: Used the Google Maps API to obtain (a) latitude and longitude based on the address, (b) distance to the central business district, (c) distance to the closest school, and (d) average rating of nearby restaurants.
 + **Feature Extraction**: Extracted property features (e.g., high floor, new, renovated) from property agent descriptions.
 + **Handling Outliers**: Compared three methods for dealing with outliers and found that removing outliers based on 1.5 times the interquartile range consistently outperformed both removing outliers based on 3 standard deviations and not removing outliers.
 
@@ -163,7 +163,7 @@ Implemented five machine learning models with baseline parameter configurations 
 
 <!-- MODEL DEPLOYMENT -->
 ## Model Deployment
-Integrated the XGBoost model into a web application, leveraging the Flask framework, HTML, and CSS. Users can input property listing details and instantly receive an estimate of the monthly rental price. Containerized the application using Docker and Docker Hub, culminating in a successful deployment on the render.com platform.
+Integrated the XGBoost model into a web application using Flask, HTML, and CSS. Users can enter property listing details and receive an estimate of the monthly rental price. Containerized the application with Docker, pushed the image to Docker Hub, and deployed it on render.com.
 
 <img src="images/deployment_web_app.gif" alt="Model deployment web app" width="50%">
 
