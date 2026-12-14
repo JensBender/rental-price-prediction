@@ -39,6 +39,9 @@ Built a rental price prediction model by scraping property listings and engineer
     <a href="#model-deployment">Model Deployment</a>
   </li>
   <li>
+    <a href="#limitations-and-future-work">Limitations and Future Work</a>
+  </li>
+  <li>
     <a href="#getting-started">Getting Started</a>
     <ul>
       <li><a href="#prerequisites">Prerequisites</a></li>
@@ -59,7 +62,7 @@ Built a rental price prediction model by scraping property listings and engineer
 + **Motivation**: Estimate monthly rents for Singapore rental listings with machine learning, so renters can compare an asking price with an estimate.
 + **Data Collection**: Scraped 1680 property listings from an online property portal, including information on price, size, address, bedrooms, bathrooms and more.
 + **Exploratory Data Analysis**: Visualized property locations on an interactive map, generated a word cloud of property agent descriptions to find features worth extracting, and examined descriptive statistics, distributions, and correlations.  
-+ **Data Preprocessing**: Handled missing address data and engineered location-related features using the Google Maps API, extracted property features from agent descriptions and systematically evaluated multiple outlier handling methods. 
++ **Data Preprocessing**: Handled missing address data and engineered location-related features using the Google Maps API, extracted property features from agent descriptions, and excluded high-end listings (the top 12% of rents) from the model's scope.
 + **Model Training**: Trained five machine learning models with baseline configurations, selected an XGBoost regression model with optimized hyperparameters, and achieved a test dataset performance with an RMSE of 995, a MAPE of 0.13, and an R² of 0.90.
 + **Model Deployment**: Created a web application for serving the XGBoost model using the Flask framework. Containerized this application using Docker and deployed the Docker container on render.com.
 
@@ -81,7 +84,7 @@ Built a rental price prediction model by scraping property listings and engineer
 <!-- MOTIVATION -->
 ## Motivation
 + **Problem**: Rents in Singapore are among the highest in the world. Without a reference price, renters find it hard to tell whether a listing is fairly priced or overpriced.
-+ **Project Goal**: Estimate the monthly rent of a Singapore property from its listing details, so that renters can compare the asking price with the estimate.
++ **Project Goal**: Estimate the monthly rent of a Singapore property from its listing details. Renters can compare a listing's asking price with the estimate: an asking price well above the estimate is a sign that the property may be overpriced and worth a closer look.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -113,7 +116,7 @@ Explored descriptive statistics, distributions and correlations.
 + **Data Enrichment**: Used the Google Maps API to fill in missing addresses based on property names.
 + **Feature Engineering**: Used the Google Maps API to obtain (a) latitude and longitude based on the address, (b) distance to the central business district, (c) distance to the closest school, and (d) average rating of nearby restaurants.
 + **Feature Extraction**: Extracted property features (e.g., high floor, new, renovated) from property agent descriptions.
-+ **Handling Outliers**: Compared three methods for dealing with outliers and found that removing outliers based on 1.5 times the interquartile range consistently outperformed both removing outliers based on 3 standard deviations and not removing outliers.
++ **Model Scope**: Excluded high-end listings, defined as rents above S$15,400 per month (1.5 times the interquartile range above the third quartile of the training data; 12.3% of listings). These listings spread over a wide range of rents, up to S$300,000 per month, and are too few in 1,680 listings for the model to learn them. The model, its test metrics, and the web app therefore cover listings up to S$15,400 per month.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -155,7 +158,7 @@ Implemented five machine learning models with baseline parameter configurations 
   | Validation                | 1040  | 0.14 | 0.90 |
   | Test                      | 995   | 0.13 | 0.90 |
 
-+ The **feature importance plot** highlights the top ten predictors of rental prices, with property size being the most influential. Distance to the central business district, average rating of nearby restaurants, and distance to the closest school, all obtained through the Google Maps API, follow as critical features, emphasizing the importance of location in the real estate market.  
++ The **feature importance plot** shows the top ten predictors. Property size was the most important, followed by three features obtained through the Google Maps API: distance to the central business district, average rating of nearby restaurants, and distance to the closest school.  
 ![Feature importance](images/feature_importance.png)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -167,6 +170,15 @@ Integrated the XGBoost model into a web application using Flask, HTML, and CSS. 
 
 <img src="images/deployment_web_app.gif" alt="Model deployment web app" width="50%">
 
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+<!-- LIMITATIONS AND FUTURE WORK -->
+## Limitations and Future Work
++ **High-end listings**: The web app cannot exclude high-end listings, because their rent is what it predicts. Tree-based models such as XGBoost cannot predict rents far above the highest rent in their training data, so estimates for high-end properties will be too low. A next step would be to model the full price range, for example with a log-transformed rent and error metrics less dominated by extreme rents than RMSE and R², such as MAE or MAPE.
++ **Outlier comparison**: The three outlier handling methods (none, 3 standard deviations, 1.5 interquartile ranges) were compared on differently filtered validation sets, so their scores are not directly comparable. A next step would be to compare all methods on the same validation set.
++ **Data**: The model is based on a single scrape of 1,680 listings from 2023 and reflects the rental market at that time. A next step would be to scrape current listings and retrain.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 

@@ -21,10 +21,11 @@
       <div>{{ form.submit(class="submit-button") }}</div>
     </form>
     {% if prediction %}
-      <div class="result">  
+      <div class="result">
         <p style="font-size: 1.5em;"><b>Result:</b> {{ prediction }} SGD/month</p>
       </div>
     {% endif %}
+    <p class="note">Note: The estimate is a reference point, not an exact price. The model was trained on listings with rents up to 15,400 SGD/month, so estimates for high-end properties will be too low.</p>
   </div>
   <footer>
     Background image by Jessica Lewis from <a href="https://www.pexels.com/photo/brown-wooden-welcome-wall-decor-1652402/">Pexels</a>

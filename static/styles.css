@@ -68,7 +68,15 @@ body {
   width: 410px;
   background-color: rgba(255, 255, 255, 0.9);
   padding: 20px;
-  border-radius: 10px;  
+  border-radius: 10px;
+}
+
+.note {
+  width: 410px;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 0.9em;
 }
 
 footer {
